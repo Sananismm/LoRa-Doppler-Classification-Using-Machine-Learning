@@ -2,6 +2,9 @@
 
 This project implements a complete machine learning pipeline for classifying Doppler-affected LoRa signal frames. The system uses IQ samples stored in an H5 dataset, applies simulated Doppler shifts, converts the signal into visual representations, and trains a CNN classifier to identify the Doppler condition.
 
+To download the dataset:
+https://drive.google.com/file/d/19XJ2MhmbzOngtk04QxbJxPz4i-spFkL8/view?usp=sharing
+
 ## Project Objective
 
 The main objective is to classify LoRa signal samples into different Doppler/motion categories using machine learning.
